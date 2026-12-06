@@ -1,0 +1,15 @@
+$kind: http-request
+url: http://localhost:3000/user
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\": \"habiba\",\r
+
+    \    \"email\": \"habiba@gmail.com\",\r
+
+    \    \"age\": 50\r
+
+    }"
+order: 1000
